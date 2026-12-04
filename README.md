@@ -54,10 +54,10 @@ Implementation of machine learning workflows for biological data analysis and pr
 ## 📚 Publications
 
 📄 **Artificial Intelligence-Based Identification of Druggability of Essential Hypothetical Proteins in _Plasmodium falciparum_**
-*Experimental Parasitology (2026)*
+*Experimental Parasitology (2026) https://doi.org/10.1016/j.exppara.2026.109182*
 
 📄 **An Immunoinformatics Approach for Multi-Subunit Vaccine Design Against _Plasmodium falciparum_**
-*Journal of Parasitic Diseases (2024)*
+*Journal of Parasitic Diseases (2024) https://doi.org/10.1007/s12639-024-01696-w*
 
 ---
 
