@@ -27,13 +27,14 @@ AI-powered web platform for predicting druggable proteins in *Plasmodium falcipa
 
 ---
 
-### 🧬 TCGA-BRCA Transcriptomics
+### 🤖 Machine Learning Algorithms
 
-Integrative analysis of breast cancer RNA-seq data involving differential expression analysis, WGCNA, machine learning, and survival modeling for biomarker discovery.
+Implementation of machine learning workflows for biological data analysis and predictive modeling.
 
-🔗 https://github.com/Aashu970/TRANSCRIPTOMICS_PROJECT
+🔗 https://github.com/Aashu970/ML_ALGORITHM
 
 ---
+
 
 ### 🫀 Cardiovascular Disease Protein Analysis
 
@@ -43,11 +44,11 @@ Structural bioinformatics investigation of cardiovascular disease-associated pro
 
 ---
 
-### 🤖 Machine Learning Algorithms
+### 🧬 TCGA-BRCA Transcriptomics
 
-Implementation of machine learning workflows for biological data analysis and predictive modeling.
+Integrative analysis of breast cancer RNA-seq data involving differential expression analysis, WGCNA, machine learning, and survival modeling for biomarker discovery.
 
-🔗 https://github.com/Aashu970/ML_ALGORITHM
+🔗 https://github.com/Aashu970/TRANSCRIPTOMICS_PROJECT
 
 ---
 
