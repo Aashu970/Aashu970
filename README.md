@@ -1,212 +1,100 @@
-# Hi, I'm Muskan 👋
+# Hi, I'm Muskan Ray 👋
 
-### Computational Biologist | Bioinformatics | Computational Genomics | Structural Bioinformatics | AI/ML
+### 🧬 Computational Biologist | Bioinformatician | AI for Biology
 
-I am a **Computational Biologist** interested in using computational methods, machine learning, and biological data to investigate complex biomedical questions.
+I am a Computational Biologist interested in applying computational methods, machine learning, and multi-omics analysis to understand complex biological systems and disease mechanisms.
 
-My interests lie at the intersection of **computational biology, genomics, multi-omics, structural bioinformatics, and AI/ML**.
+My research lies at the intersection of:
 
-I am particularly interested in developing computational approaches that connect **biological data with machine learning and molecular-level analysis**.
-
----
-
-## 🔬 Research Interests
-
-* Computational genomics
-* Transcriptomics & multi-omics
-* Structural bioinformatics
-* Protein structure and function analysis
-* Molecular docking & molecular interactions
-* Machine learning for biological data
-* AI applications in computational biology
-* Computational disease biology
-* Integrative analysis of biological datasets
-* AI-driven approaches for genomics and biomedical research
+- 🧬 Computational Genomics & Transcriptomics
+- 📊 Multi-Omics Integration
+- 🧪 Structural Bioinformatics
+- 🤖 Machine Learning for Biological Data
+- 💊 Computational Drug Discovery
+- 🔍 Biomarker Discovery
 
 ---
 
-## 🧠 Technical Skills
+> 💡 **Research Focus:** Integrating genomics, multi-omics, structural bioinformatics, and machine learning to uncover biological mechanisms and accelerate biomedical discovery.
 
-### Programming & Data Analysis
+## 🚀 Featured Projects
 
-* Python
-* R
-* JavaScript
-* HTML & CSS
-* Data preprocessing
-* Data analysis
-* Data visualization
-* Machine learning
+### 🔬 PLASMO-PRED
 
-### Bioinformatics
+AI-powered web platform for predicting druggable proteins in *Plasmodium falciparum* to support antimalarial drug discovery.
 
-* Computational biology
-* Computational genomics
-* Transcriptomics
-* Multi-omics analysis
-* Protein analysis
-* Structural bioinformatics
-* Molecular docking
-* Protein–ligand interaction analysis
-
-### Molecular & Computational Tools
-
-* GROMACS
-* Molecular docking workflows
-* Protein structure analysis
-* Linux
-* Git & GitHub
-* Jupyter Notebook
+🔗 https://github.com/Aashu970/PLASMOPRED
 
 ---
 
-# 🧬 Selected Projects
+### 🧬 TCGA-BRCA Transcriptomics
 
-## 🔬 PLASMOPRED
+Integrative analysis of breast cancer RNA-seq data involving differential expression analysis, WGCNA, machine learning, and survival modeling for biomarker discovery.
 
-A computational biology project exploring biological prediction through computational and machine-learning approaches.
-
-**Focus:**
-
-* Biological prediction
-* Computational analysis
-* Machine learning
-* Data-driven biological research
-
-🔗 [View Repository](https://github.com/Aashu970/PLASMOPRED)
+🔗 https://github.com/Aashu970/TRANSCRIPTOMICS_PROJECT
 
 ---
 
-## 🤖 Machine Learning Algorithms
+### 🫀 Cardiovascular Disease Protein Analysis
 
-A Python-based project focused on implementing and exploring machine-learning algorithms and computational prediction approaches.
+Structural bioinformatics investigation of cardiovascular disease-associated proteins involving molecular docking and protein-ligand interaction analysis.
 
-**Focus:**
-
-* Machine learning
-* Python
-* Data preprocessing
-* Algorithm implementation
-* Model development
-* Computational prediction
-
-🔗 [View Repository](https://github.com/Aashu970/ML_ALGORITHM)
+🔗 https://github.com/Aashu970/CVD_PROTEIN_ANALYSIS
 
 ---
 
-## 🧬 Transcriptomics Project
+### 🤖 Machine Learning Algorithms
 
-A computational biology project involving transcriptomic analysis and downstream molecular investigation.
+Implementation of machine learning workflows for biological data analysis and predictive modeling.
 
-**Focus:**
-
-* Transcriptomic analysis
-* Molecular targets
-* Computational analysis
-* Structural analysis
-* Molecular docking
-
-🔗 [View Repository](https://github.com/Aashu970/TRANSCRIPTOMICS_PROJECT)
+🔗 https://github.com/Aashu970/ML_ALGORITHM
 
 ---
 
-## 🧪 CVD Protein Analysis
+## 📚 Publications
 
-A computational analysis project focused on disease-associated proteins and their structural and molecular characteristics.
+📄 **Artificial Intelligence-Based Identification of Druggability of Essential Hypothetical Proteins in _Plasmodium falciparum_**
+*Experimental Parasitology (2026)*
 
-**Focus:**
-
-* Protein analysis
-* Structural bioinformatics
-* Molecular docking
-* Protein–ligand interactions
-* Computational approaches to disease biology
-
-🔗 [View Repository](https://github.com/Aashu970/CVD_PROTEIN_ANALYSIS)
+📄 **An Immunoinformatics Approach for Multi-Subunit Vaccine Design Against _Plasmodium falciparum_**
+*Journal of Parasitic Diseases (2024)*
 
 ---
 
-# 🧬 Research Direction
+## 🛠️ Technical Skills
 
-My current research interests are centered around the integration of:
+**Programming:** Python, R, JavaScript
 
-```text
-       Biological Data
-             │
-             ▼
-      Computational Biology
-             │
-      ┌──────┴──────┐
-      ▼             ▼
-   Genomics      Structural
-   & Omics      Bioinformatics
-      │             │
-      └──────┬──────┘
-             ▼
-        AI / ML Methods
-             │
-             ▼
-    Biological Interpretation
-             │
-             ▼
-     Biomedical Research
-```
+**Bioinformatics:** Transcriptomics, Computational Genomics, Multi-Omics, Network Biology, Structural Bioinformatics
 
-I am particularly interested in exploring how **machine learning and computational approaches can be applied to genomic, transcriptomic, and molecular data** to address biological and biomedical research questions.
+**Machine Learning:** Scikit-learn, Predictive Modeling, Data Analysis
+
+**Tools:** GROMACS, AutoDock Vina, Cytoscape, Linux, Git, Jupyter Notebook
 
 ---
 
-# 🎓 PhD Research Interests
+## 🎯 Research Interests
 
-I am interested in pursuing research in areas including:
-
-* AI for computational biology
-* Computational genomics
-* Machine learning for multi-omics
-* AI/ML for biological prediction
-* Structural bioinformatics
-* Computational drug discovery
-* Integrative genomics
-* Machine learning for disease biology
-
-I am interested in research environments that combine **biology, computation, and AI** to investigate challenging biomedical problems.
+- AI for Computational Biology
+- Computational Genomics
+- Machine Learning for Multi-Omics
+- Precision Medicine
+- Structural Bioinformatics
+- Computational Drug Discovery
+- Cancer Genomics
+- Disease Biology
 
 ---
 
-# 🌱 Currently Exploring
+## 📫 Connect With Me
 
-I am continuing to develop my skills in:
+🌐 Portfolio: https://muskan-ray-bioinformatic-l3rohf1.gamma.site/
 
-* Advanced machine learning
-* Computational genomics
-* Multi-omics integration
-* Structural bioinformatics
-* Molecular simulation
-* AI applications in biology
-* Reproducible computational research
+💼 LinkedIn: https://www.linkedin.com/in/muskan-ray-a12004222/
+
+📚 Google Scholar: https://scholar.google.com/citations?user=NrDb7TQAAAAJ
+
+🔬 ORCID: https://orcid.org/0009-0005-9616-0926
 
 ---
-
-# 🤝 Collaboration
-
-I am interested in connecting and collaborating on projects involving:
-
-**Bioinformatics · Computational Biology · Genomics · Multi-omics · Machine Learning · Structural Bioinformatics · Molecular Docking · AI for Biology**
-
----
-
-# 📫 Connect With Me
-
-* **GitHub:** [@Aashu970](https://github.com/Aashu970)
-* **LinkedIn:** [Muskan Ray](https://www.linkedin.com/in/muskan-ray-a12004222/)
-
----
-
-## 💡 Research Focus
-
-> **Using computational methods and AI to understand biological systems and address challenging biomedical questions.**
-
----
-
-⭐ **Thanks for visiting my profile!**
 
